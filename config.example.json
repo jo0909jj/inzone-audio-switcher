@@ -1,0 +1,11 @@
+{
+  "headsetDeviceMatch": "Headphone Game (INZONE H9 / INZONE H7 - Game)",
+  "fallbackDeviceMatch": "Speakers",
+  "headsetDisplayName": "INZONE 耳機",
+  "fallbackDisplayName": "喇叭 / 螢幕音效",
+  "inzoneLogPath": "%APPDATA%\\Sony\\INZONE Hub\\ActionLog.log",
+  "switchCommunicationsRole": true,
+  "showNotifications": true,
+  "notificationDurationMs": 1000,
+  "pollIntervalMs": 1000
+}

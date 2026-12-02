@@ -1,0 +1,7 @@
+# Local runtime & machine-specific files
+config.json
+switcher.log
+InzoneAudioSwitcher.exe
+*.pdb
+*.tmp
+*.bak
